@@ -1,0 +1,1 @@
+Unter *Profil bearbeiten* findst du rechts eine Auflistung aller Mitglieder deiner Bestellgruppe. Über *Neues Mitglied einladen* kannst du andere Personen wie Familienmitglieder, WG-KollegInnen, NachbarInnen einladen, Teil deiner Bestellgruppe zu werden, indem du ihre Email eingibst. Sie bekommen dann einen eigenen Zugang zur Foodsoft.
