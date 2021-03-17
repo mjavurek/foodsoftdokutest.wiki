@@ -7,11 +7,12 @@ Beachte allerdings, dass eine Überweisung ein bis zwei Banktage dauert, bis sie
 Wenn du den Code abtippst, statt ihn zu kopieren (grundsätzlich nicht empfohlen weil zu fehleranfällig), achte bitte ganz genau darauf, dass jedes einzelne Zeichen korrekt ist:
 *   Zahl 0 und und nicht Buchstabe O
 *   Punkt und nicht Komma
-  *   Cent-Beträge müssen durch einen **Punkt als Dezimaltrenner** abgetrennt sein, z.B: FS123.456G25.50 für 25,50 €.
-*   keine Leerzeichen im Code (Smartphones fügen gern ein Leerzeichen nach dem Punkt ein, das du bitte löschen musst)
-*   Code unvollständig, weil Zeichen fehlen
-*   Die Summe aus Guthaben und Mitgliedsbeitrag muss mit dem überwiesenen Betrag zusammenstimmen
-  *   Du kannst einen Code nur dann mehrfach verwenden, wenn du genau die selben Beträge für Mitgliedsbeitrag und/oder Guthaben überweist. Ansonsten musst du in der Foodsoft einen passenden Code mit dem Zahlungsreferenz-Rechner erstellen.
+  * Cent-Beträge müssen durch einen **Punkt als Dezimaltrenner** abgetrennt sein, z.B: FS123.456G25.50 für 25,50 €.
+* keine Leerzeichen im Code (Smartphones fügen gern ein Leerzeichen nach dem Punkt ein, das du bitte löschen musst)
+* Code unvollständig, weil Zeichen fehlen:
+  * abgeschnitten beim Markieren fürs Kopieren
+  * Zeichen beim Abtippen übersehen 
+  * keine Transaktionskürzel mit Geldbetrag/beträgen
 
 
 Wenn der Code fehlerhaft ist, wird er von der Foodosft nicht erkannt und dein Guthaben wird nicht automatisch aufgeladen. Ein Mitglied deiner Foodcoop mit Zugriff auf die Finanzverwaltung muss das händisch erledigen. Bitte erspare dir die Verzögerung und der Finanzverwaltung deiner Foodcoop den Aufwand, indem du dich um korrekte Zahlungsreferenzcodes bemühst.
@@ -140,7 +141,8 @@ FS123.456G25M10
 
 </table>
 
-
+*   Die Summe aus Guthaben und Mitgliedsbeitrag muss mit dem überwiesenen Betrag zusammenstimmen
+*   Du kannst einen Code nur dann mehrfach verwenden, wenn du genau die selben Beträge für Mitgliedsbeitrag und/oder Guthaben überweist. Ansonsten musst du in der Foodsoft einen passenden Code mit dem Zahlungsreferenz-Rechner erstellen.
 
 
 
