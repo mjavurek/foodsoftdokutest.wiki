@@ -13,7 +13,7 @@ und auf den eingekreisten Button geklickt so aus:
 # Menüstruktur
 Das Menü enthält die Einträge und 
 * Dashboard
-  * Foodcoop
+* Foodcoop
   * Mitglieder
   * Arbeitsgruppen
   * Bestellgruppen
@@ -38,4 +38,4 @@ Rechts oberhalb des Menüs gibt es noch die blau hinterlegten Links
   * Zahlungsreferenz-Rechner
   * abmelden 
 * (Einen Link zur Homepage deiner Foodcoop)
-*  Feedback
+* Feedback
