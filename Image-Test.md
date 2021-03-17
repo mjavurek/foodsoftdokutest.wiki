@@ -2,6 +2,6 @@
 
 Here a Foodsoft Screenshot should by displayed:
 
-![This alt-Text is displayed instead of the image linked to github](https://github.com/mjavurek/foodsoftdokutest/blob/main/Foodsoft%20Dokumentation%202021-03-17_html_5f0c36305f0bc94a.png)
+![This alt-Text is displayed instead of the image linked to github](https://github.com/mjavurek/foodsoftdokutest/blob/main/bilder/menu1breit.png)
 
 If you dont see an image above this text, something went wrong.
