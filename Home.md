@@ -2,11 +2,11 @@
 * [[Foodsoft Aufruf und Anmeldung]]
 * [[Startseite: Dashboard]]	
 * [[Navigation]]	
-* [[Meine Bestellgruppe verwalten]]	
-  * Profil bearbeiten: meine Kontaktdaten	
-  * Neue Mitglieder zur eigenen Bestellgruppe einladen	
-  * Meine Bestellgruppe: Kontostand und Kontoauszug einsehen	
-  * Zahlungsreferenz-Rechner	
+* Meine Bestellgruppe verwalten	
+  * [[Profil bearbeiten: meine Kontaktdaten]]	
+  * [[Neue Mitglieder zur eigenen Bestellgruppe einladen]]	
+  * [[Kontostand und Kontoauszug einsehen]]	
+  * [[Zahlungsreferenz-Rechner]]	
 * Bestellen über die Foodsoft	
   * Mindestbestellmengen	
   * Gebindegrößen und Toleranz	
