@@ -1,0 +1,6 @@
+In der Foodsoft hast du ein virtuelles Konto mit Guhaben. Im Kasten links siehst du
+*   **Kontostand** deiner Bestellgruppe: dieses Guthaben besitzt deine Bestellgruppe aktuell.
+*   **Verfügbares Guthaben:** <span style="font-weight: normal"></span> <span style="font-weight: normal">dieses Guthaben kannst du für Bestellungen verwenden. Es ist in der Regel weniger als dein Kontostand. Das kommt daher, dass bei Bestellungen das Geld dafür zunächst nur „reserviert“ wird. Erst wenn die Bestellungen abgrechnet werden (das machen KollegInnen in deiner Foodcoop und kann durchaus ein paar Wochen dauern), wird dein Kontostand entsprechend verringert.
+*   Je nachdem ob deine Foodcoop **Transaktionsklassen **verwendet, kann es sein, dass dein Kontostand noch in einzelne Teilbereiche aufgegliedert ist, z.B. für Bestellungen und Mitgliedsbeitrag. Die Summe der Teilbereiche sollten immer den Kontostand ergeben.
+
+Im rechten Bereich siehst du einen Kontoauszug. Nur abgerechnete Bestellungen scheinen hier auf.
